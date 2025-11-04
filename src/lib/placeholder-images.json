@@ -1,0 +1,369 @@
+{
+  "about": {
+    "mission": {
+      "src": "/images/about/mission.webp",
+      "hint": "abstract technology"
+    },
+    "vision": {
+      "src": "/images/about/vision.webp",
+      "hint": "glowing futuristic"
+    },
+    "team": {
+      "francois_ceo": {
+        "src": "/images/about/team-francois.webp",
+        "hint": "male ceo"
+      },
+      "sisley_cto": {
+        "src": "/images/about/team-sisley.webp",
+        "hint": "tech person"
+      },
+      "kamal_cdo": {
+        "src": "/images/about/team-kamal.webp",
+        "hint": "male designer"
+      },
+      "chloe_com": {
+        "src": "/images/about/team-chloe.webp",
+        "hint": "female portrait"
+      }
+    }
+  },
+  "account": {
+    "project_nebula": {
+      "src": "/images/account/project-nebula.webp",
+      "hint": "nebula space"
+    },
+    "clothing_brand": {
+      "src": "/images/account/clothing-brand.webp",
+      "hint": "fashion design"
+    },
+    "nova_design": {
+      "src": "/images/account/nova-design.webp",
+      "hint": "abstract gradient"
+    }
+  },
+  "auth": {
+    "mock_user": {
+      "src": "/workstations/mock-user.webp",
+      "hint": "person portrait"
+    }
+  },
+  "blog": {
+    "author_francois": {
+      "src": "/images/blog/authors/francois.webp",
+      "hint": "male author"
+    },
+    "author_sisley": {
+      "src": "/images/blog/authors/sisley.webp",
+      "hint": "tech person"
+    },
+    "author_chloe": {
+      "src": "/images/blog/authors/chloe.webp",
+      "hint": "female author"
+    },
+    "author_ziari": {
+      "src": "/images/blog/authors/ziari.webp",
+      "hint": "designer portrait"
+    },
+    "author_chloe2": {
+      "src": "/images/blog/authors/chloe2.webp",
+      "hint": "woman portrait"
+    },
+    "author_sisley2": {
+      "src": "/images/blog/authors/sisley2.webp",
+      "hint": "man technology"
+    },
+    "author_francois2": {
+      "src": "/images/blog/authors/francois2.webp",
+      "hint": "ceo portrait"
+    },
+    "author_ziari2": {
+      "src": "/images/blog/authors/ziari2.webp",
+      "hint": "male designer"
+    },
+    "post_innovation": {
+      "src": "/images/blog/posts/innovation.webp",
+      "hint": "abstract innovation"
+    },
+    "post_workflow": {
+      "src": "/images/blog/posts/workflow.webp",
+      "hint": "flow chart"
+    },
+    "post_prompt": {
+      "src": "/images/blog/posts/prompt.webp",
+      "hint": "glowing brain"
+    },
+    "post_maquette": {
+      "src": "/images/blog/posts/maquette.webp",
+      "hint": "abstract design"
+    },
+    "post_music": {
+      "src": "/images/blog/posts/music.webp",
+      "hint": "sound waves"
+    },
+    "post_coffee": {
+      "src": "/images/blog/posts/coffee.webp",
+      "hint": "coffee flatlay"
+    },
+    "post_vision": {
+      "src": "/images/blog/posts/vision.webp",
+      "hint": "glowing network"
+    },
+    "post_code": {
+      "src": "/images/blog/posts/code.webp",
+      "hint": "code screen"
+    },
+    "post_gallery": {
+      "src": "/images/blog/posts/gallery.webp",
+      "hint": "art gallery"
+    },
+    "post_light_philosophy": {
+      "src": "https://picsum.photos/seed/light_philosophy/1280/720",
+      "hint": "minimalist light"
+    },
+    "post_light_workflow": {
+      "src": "https://picsum.photos/seed/light_workflow/1280/720",
+      "hint": "interface design"
+    }
+  },
+  "collaborations": {
+    "alice": {
+      "src": "/images/collaborations/alice.webp",
+      "hint": "woman developer"
+    },
+    "bob": {
+      "src": "/images/collaborations/bob.webp",
+      "hint": "male musician"
+    },
+    "nebula_logo": {
+      "src": "/images/collaborations/nebula-logo.webp",
+      "hint": "abstract logo"
+    },
+    "clara": {
+      "src": "/images/collaborations/clara.webp",
+      "hint": "female designer"
+    },
+    "david": {
+      "src": "/images/collaborations/david.webp",
+      "hint": "ai expert"
+    },
+    "ecom_logo": {
+      "src": "/images/collaborations/ecom-logo.webp",
+      "hint": "minimalist logo"
+    }
+  },
+  "features": {
+    "artist_creative": {
+      "src": "/images/features/artist-creative.webp",
+      "hint": "artist painting"
+    },
+    "tech_setup": {
+      "src": "/images/features/tech-setup.webp",
+      "hint": "computer setup"
+    },
+    "team_office": {
+      "src": "/images/features/team-office.webp",
+      "hint": "team collaboration"
+    },
+    "developer": {
+      "src": "https://picsum.photos/seed/developer_setup/600/800",
+      "hint": "developer setup"
+    },
+    "professional": {
+      "src": "https://picsum.photos/seed/professional_desk/600/800",
+      "hint": "professional desk"
+    },
+    "interface_1": {
+      "src": "https://picsum.photos/seed/interface_1/600/400",
+      "hint": "ui design"
+    },
+    "interface_2": {
+      "src": "https://picsum.photos/seed/interface_2/600/400",
+      "hint": "dark mode"
+    },
+    "collaboration": {
+      "src": "https://picsum.photos/seed/collaboration_office/600/400",
+      "hint": "team meeting"
+    },
+    "ai_interface": {
+      "src": "https://picsum.photos/seed/ai_interface/600/400",
+      "hint": "futuristic ui"
+    },
+    "file_manager": {
+      "src": "https://picsum.photos/seed/file_manager/600/400",
+      "hint": "file system"
+    },
+    "dark_mode": {
+      "src": "https://picsum.photos/seed/dark_mode_ui/600/400",
+      "hint": "dark interface"
+    },
+    "cooling_system": {
+      "src": "/images/features/cooling-system.webp",
+      "hint": "liquid cooling"
+    },
+    "chassis_open": {
+      "src": "/images/features/chassis-open.webp",
+      "hint": "computer case"
+    }
+  },
+  "forum": {},
+  "gallery": {
+    "crystal_city": {
+      "src": "/images/gallery/crystal-city.webp",
+      "hint": "crystal city"
+    },
+    "enchanted_forest": {
+      "src": "/images/gallery/enchanted-forest.webp",
+      "hint": "enchanted forest"
+    },
+    "weather_app": {
+      "src": "/images/gallery/weather-app.webp",
+      "hint": "ui design"
+    },
+    "time_keeper": {
+      "src": "/images/gallery/time-keeper.webp",
+      "hint": "steampunk clock"
+    },
+    "robot_gardener": {
+      "src": "/images/gallery/robot-gardener.webp",
+      "hint": "robot future"
+    },
+    "pop_art": {
+      "src": "/images/gallery/pop-art.webp",
+      "hint": "pop art"
+    }
+  },
+  "gpu": {
+    "card_1": {
+      "src": "/images/gpu/gpu1.png",
+      "hint": "graphics card"
+    },
+    "card_2": {
+      "src": "/images/gpu/gpu2.png",
+      "hint": "graphics card"
+    },
+    "card_3": {
+      "src": "/images/gpu/gpu3.png",
+      "hint": "graphics card"
+    },
+    "card_4": {
+      "src": "/images/gpu/gpu4.png",
+      "hint": "graphics card"
+    }
+  },
+  "hardware": {
+    "alpha": {
+      "src": "/images/store/x-alpha-2.webp",
+      "hint": "computer tower"
+    },
+    "phi": {
+      "src": "https://picsum.photos/seed/hardware_phi/800/600",
+      "hint": "desktop computer"
+    },
+    "omega": {
+      "src": "https://picsum.photos/seed/hardware_omega/800/600",
+      "hint": "sleek computer"
+    },
+    "ports": {
+      "src": "https://picsum.photos/seed/hardware_ports/400/200",
+      "hint": "computer ports"
+    },
+    "ports_board": {
+      "src": "https://picsum.photos/seed/ports_board/1600/900",
+      "hint": "computer motherboard"
+    },
+    "display_sdr": {
+      "src": "https://picsum.photos/seed/display_sdr/1920/1080",
+      "hint": "vibrant landscape"
+    },
+    "display_hdr": {
+      "src": "https://picsum.photos/seed/display_hdr/1920/1080",
+      "hint": "vibrant landscape"
+    },
+    "chassis": {
+      "src": "https://picsum.photos/seed/chassis_view/800/600",
+      "hint": "computer case"
+    }
+  },
+  "store": {
+    "x-phi-1": {
+      "src": "/images/store/x-phi-1.webp"
+    },
+    "x-phi-2": {
+      "src": "/images/store/x-phi-2.webp"
+    },
+    "x-phi-3": {
+      "src": "/images/store/x-phi-3.webp"
+    },
+    "x-phi-4": {
+      "src": "/images/store/x-phi-4.webp"
+    },
+    "x-alpha": {
+      "src": "/images/store/x-alpha.webp"
+    },
+    "x-pi": {
+      "src": "/images/store/x-pi.webp"
+    },
+    "x-omega": {
+      "src": "/images/store/x-omega.webp"
+    },
+    "xos-pro": {
+      "src": "/images/store/xos-pro.webp"
+    },
+    "x-pen": {
+      "src": "/images/store/x-pen.webp"
+    },
+    "x-sound": {
+      "src": "/images/store/x-sound.webp"
+    },
+    "x-vision": {
+      "src": "/images/store/x-vision.webp"
+    },
+    "x-flux-plugin": {
+      "src": "/images/store/x-flux-plugin.webp"
+    },
+    "x-type": {
+      "src": "/images/store/x-type.webp"
+    },
+    "x-sigma": {
+      "src": "/images/store/x-sigma.webp"
+    }
+  },
+  "general": {
+    "user_avatar": {
+      "src": "/images/general/user-avatar.webp",
+      "hint": "person portrait"
+    }
+  },
+  "homepage": {
+    "community": {
+      "src": "/images/homepage/community.webp",
+      "hint": "creative team meeting"
+    },
+    "gallery": {
+      "src": "/images/homepage/gallery.webp",
+      "hint": "art gallery"
+    },
+    "careers": {
+      "src": "/images/homepage/careers.webp",
+      "hint": "person working on laptop"
+    }
+  },
+  "mind": {
+    "clip1": {
+      "src": "/images/mind/clip1.webp",
+      "hint": "forest drone shot"
+    },
+    "clip2": {
+      "src": "/images/mind/clip2.webp",
+      "hint": "person interview"
+    },
+    "clip3": {
+      "src": "/images/mind/clip3.webp",
+      "hint": "flower macro"
+    },
+    "clip4": {
+      "src": "/images/mind/clip4.webp",
+      "hint": "city night"
+    }
+  }
+}
